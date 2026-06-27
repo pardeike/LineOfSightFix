@@ -1,18 +1,21 @@
-## RimWorld LineOfSightFix Mod
+# Line Of Sight Fix
 
-### About
+Line Of Sight Fix improves how RimWorld checks shots aimed at pawns.
 
-This mod fixes the aiming towards pawns where vanilla targets cells around that pawn but the shot actually goes to the position of the pawn.
+Vanilla can test cells around a pawn even though the shot itself goes toward the pawn position. That mismatch can make some line-of-sight checks feel wrong.
 
-Powered by [Harmony Patch Library](https://github.com/pardeike/Harmony)
+This mod lines those checks up better, so aiming at pawns behaves more like the shot you actually see.
 
-### License
+----
 
-Free. As in free beer. Copy, learn and be respectful.
+If you are looking for the Steam Workshop versions:
+https://steamcommunity.com/id/brrainz/myworkshopfiles/
 
-### Contact
+For mod support/feedback, visit my Discord:
+https://discord.gg/CYnWvrbNhD
 
-Andreas Pardeike  
-Email: andreas@pardeike.net  
-Steam: pardeike  
-Twitter: @pardeike
+Support me with as little as $1:
+https://patreon.com/pardeike
+
+ENJOY
+/Brrainz
